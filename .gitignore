@@ -1,0 +1,16 @@
+# Ignore virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore datasets and models
+data/
+dataset/
+*.zip
+*.h5
+*.ckpt
+
+# Ignore IDE/project configs
+.vscode/
+.idea/
